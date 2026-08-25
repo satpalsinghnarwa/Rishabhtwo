@@ -1,0 +1,433 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rishabh</title>
+    
+
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f7f8fa;
+            color: #14213d;
+        }
+
+        .main-container {
+            max-width: 1050px;
+            margin: 14px auto;
+            background: #fff;
+            border: 1px solid #e5e7eb;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, .08);
+            display: grid;
+            grid-template-columns: 1fr 1.08fr;
+            overflow: hidden;
+        }
+
+        /* LEFT SIDE */
+        .left-section {
+            padding: 38px 36px 25px;
+        }
+
+        .heading {
+            font-size: 28px;
+            line-height: 1.3;
+            font-weight: 700;
+            color: #071a38;
+            margin-bottom: 24px;
+        }
+
+        .subtitle {
+            font-size: 18px;
+            color: #344766;
+            margin-bottom: 25px;
+        }
+
+        /* Trainer Card */
+        .trainer-card {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 7px 20px rgba(0, 0, 0, .10);
+            margin-bottom: 34px;
+        }
+
+        .trainer-img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            object-fit: cover;
+            flex-shrink: 0;
+        }
+
+        .trainer-name {
+            font-size: 17px;
+            font-weight: 700;
+            color: #101c32;
+            margin-bottom: 5px;
+        }
+
+        .trainer-info {
+            font-size: 16px;
+            line-height: 1.55;
+            color: #536887;
+        }
+
+        /* Form */
+        .form-group {
+            margin-bottom: 27px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 16px;
+            font-weight: 500;
+            color: #071a38;
+            margin-bottom: 9px;
+        }
+
+        .required {
+            color: #e53935;
+        }
+
+        .form-group input {
+            width: 100%;
+            height: 48px;
+            border: 1px solid #cbd3df;
+            border-radius: 6px;
+            outline: none;
+            padding: 0 14px;
+            font-size: 16px;
+            transition: .2s;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, .08);
+        }
+
+        .form-group input:focus {
+            border-color: #2161f5;
+            box-shadow: 0 0 0 2px rgba(33, 97, 245, .12);
+        }
+
+        /* WhatsApp Input */
+        .phone-box {
+            display: flex;
+            align-items: center;
+            height: 48px;
+            border: 1px solid #cbd3df;
+            border-radius: 6px;
+            overflow: hidden;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, .08);
+        }
+
+        .country {
+            width: 55px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 21px;
+            background: #fff;
+        }
+
+        .phone-box input {
+            border: 0;
+            box-shadow: none;
+            height: 100%;
+            flex: 1;
+        }
+
+        .phone-box input:focus {
+            box-shadow: none;
+        }
+
+        .whatsapp-note {
+            font-size: 16px;
+            color: #536887;
+            margin-top: 10px;
+        }
+
+        .whatsapp-icon {
+            color: #20c463;
+            font-size: 19px;
+        }
+
+       .register-btn {
+	text-decoration: none;
+	background-color: #0aa51b;
+	color: #fff;
+	font-size: 18px;
+	padding: 20px 45px;
+	border-radius: 10px;
+}
+
+        /* Payment */
+        .payment-icons {
+            text-align: center;
+            margin-top: 22px;
+            color: #555;
+            font-size: 13px;
+            font-weight: 600;
+            word-spacing: 8px;
+        }
+
+        /* RIGHT SIDE */
+        .right-section {
+            background: #fbfcfd;
+            padding: 36px 36px 30px;
+            border-left: 1px solid #f0f0f0;
+        }
+
+        .workshop-image {
+            width: 100%;
+            display: block;
+            aspect-ratio: 1 / 1;
+            object-fit: cover;
+            margin-bottom: 38px;
+            border-radius: 10px;
+        }
+
+        .class-title {
+            font-size: 22px;
+            color: #071a38;
+            margin-bottom: 17px;
+        }
+
+        .class-detail {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 18px;
+            color: #536887;
+            margin-bottom: 18px;
+        }
+
+        .icon {
+            font-size: 22px;
+            color: #64748b;
+            width: 20px;
+        }
+
+        .highlights-title {
+            font-size: 22px;
+            color: #071a38;
+            margin-top: 30px;
+            margin-bottom: 14px;
+        }
+
+        .highlight {
+            display: flex;
+            align-items: flex-start;
+            gap: 9px;
+            font-size: 17px;
+            line-height: 1.55;
+            color: #536170;
+            margin-bottom: 10px;
+        }
+
+        .check {
+            color: #20c978;
+            font-size: 19px;
+            flex-shrink: 0;
+        }
+
+        /* MOBILE */
+        @media(max-width:800px) {
+
+            .main-container {
+                grid-template-columns: 1fr;
+                margin: 10px;
+            }
+
+            .left-section,
+            .right-section {
+                padding: 28px 22px;
+            }
+
+            .right-section {
+                border-left: 0;
+                border-top: 1px solid #eee;
+            }
+
+            .heading {
+                font-size: 25px;
+            }
+
+            .subtitle {
+                font-size: 17px;
+            }
+
+            .workshop-image {
+                margin-bottom: 28px;
+            }
+        }
+
+        @media(max-width:480px) {
+
+            .main-container {
+                margin: 0;
+                border-radius: 0;
+                border: 0;
+            }
+
+            .left-section,
+            .right-section {
+                padding: 25px 18px;
+            }
+
+            .heading {
+                font-size: 23px;
+            }
+
+            .trainer-card {
+                padding: 15px;
+                gap: 12px;
+            }
+
+            .trainer-img {
+                width: 65px;
+                height: 65px;
+            }
+
+            .trainer-name {
+                font-size: 16px;
+            }
+
+            .trainer-info {
+                font-size: 14px;
+            }
+
+            .register-btn {
+                height: 58px;
+                font-size: 18px;
+            }
+
+            .class-title,
+            .highlights-title {
+                font-size: 20px;
+            }
+
+            .class-detail {
+                font-size: 16px;
+            }
+
+            .highlight {
+                font-size: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="main-container">
+
+        <!-- LEFT SECTION -->
+        <div class="left-section">
+
+            <h1 class="heading">
+                Rishabh Concept Tr@ding Community
+            </h1>
+
+            <div class="subtitle">
+                AI powered smart indicator
+            </div>
+
+            <!-- Trainer -->
+            <div class="trainer-card">
+
+                <img src="img.webp" alt="Trainer" class="trainer-img">
+
+                <div>
+                    <div class="trainer-name">
+                        Rishabh
+                    </div>
+
+                    <div class="trainer-info">
+                        Daily market notes, watchlist ideas aur disciplined trading learning — ek clean WhatsApp
+                        community me.
+                    </div>
+                </div>
+
+            </div>
+
+          
+        
+
+        <a href="https://chat.whatsapp.com/HldcRtWfVVI1err1sb8XIm" class="register-btn" onclick="fbq('track', 'Contact');">Join Whatsapp Community</a>
+    
+
+        </div>
+
+
+        <!-- RIGHT SECTION -->
+        <div class="right-section">
+
+            <img src="fg.webp" alt="English Speaking Workshop" class="workshop-image">
+
+
+            <h2 class="class-title">
+                Smarter market tracking, simple language. Join karke price action, risk planning, market view aur
+                important levels ke updates follow karo. </h2>
+
+
+
+
+            <h2 class="highlights-title">
+                Workshop Highlights
+            </h2>
+
+
+            <div class="highlight">
+                <span class="check">✅</span>
+                <span>
+                    Daily market overview — clear levels, trend view aur important zones ko easy format me samjho.
+                </span>
+            </div>
+
+
+            <div class="highlight">
+                <span class="check">✅</span>
+                <span>
+                    Trade learning updates — entry planning, patience, risk control aur setup discipline pe focus.
+                </span>
+            </div>
+
+
+            <div class="highlight">
+                <span class="check">✅</span>
+                <span>
+                    Community-style guidance — noisy tips ke bajay structured observations aur practical notes.
+                </span>
+            </div>
+
+
+            <div class="highlight">
+                <span class="check">✅</span>
+                <span>
+                    Beginner-friendly language — market concepts ko Hinglish me simple aur actionable way me follow
+                    karo.
+                </span>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+
+
+
+</html>
